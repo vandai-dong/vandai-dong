@@ -15,7 +15,7 @@ I have a Master's in Computer Science from the University of Wollongong and a ba
 
 ## Technologies
 
-**Frontend:** React, JavaScript, HTML, CSS  
+**Frontend:** React, Marko.js, JavaScript, TypeScript, HTML, CSS  
 **Backend:** C#, .NET, Python  
 **Data:** PostgreSQL, machine learning, data pipelines  
 **Tools:** Git, GitHub
